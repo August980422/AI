@@ -1,2 +1,2 @@
 # AI
-AI test
+``` .\venv\Scripts\Activate.ps1 ```
